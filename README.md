@@ -21,3 +21,7 @@ node scripts/anonimizar.js restaurar resposta.txt peticao.tabela.json
 O arquivo `.tabela.json` tem os dados reais: ele fica no seu computador e nunca vai para a IA.
 
 Detalhes em [SKILL.md](SKILL.md).
+
+## Licença
+
+MIT. Veja [LICENSE](LICENSE).
